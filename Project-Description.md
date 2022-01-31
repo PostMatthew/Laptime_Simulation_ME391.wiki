@@ -1,6 +1,6 @@
 # Project Description 
 
-This project is to develop a lap time simulation tool to be used for the Lafayette Motorsports project. The lap time simulation will allow for Lafayette Motorsports to input GPS data for a given track and relevant car parameters and have returned their projected lap time around the track for varying driver styles. The project is split into three tentative phases (w/an additional phase 0 for initial administrative work):
+This project is to develop a lap time simulation tool to be used for the Lafayette Motorsports project. The lap time simulation will allow for Lafayette Motorsports to input GPS data for a given track and relevant car parameters and have returned their projected lap time around the track for varying driver styles. The project is split into three tentative phases (w/an additional phase zero for initial administrative work):
 
 ### Phase 0: Administrative Setup
 Description: This phase serves as a primer for the first two week of the semester for any necessary administrative work. This phase should be completed as soon as possible in order to commence with the project. 
