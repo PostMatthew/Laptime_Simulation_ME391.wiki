@@ -1,5 +1,5 @@
 # High Level Schedule & Relevant Action Items:
-After each week’s meeting w/Professor Brown, Matt will update this section with any needed changes and action items for the week. These action items will also be represented in the project section of the Github repository in order to visually assess progress. Each week will be assigned a phase indicator as well. 
+After each week’s meeting w/Professor Brown, I will update this section with any needed changes and action items for the week. These action items will also be represented in the project section of the Github repository in order to visually assess progress. Each week will be assigned a phase indicator as well. 
 
 *** 
 
