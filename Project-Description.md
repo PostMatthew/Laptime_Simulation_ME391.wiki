@@ -1,9 +1,4 @@
-# Proposed Project Plan/Syllabus
-
-## Introduction:
-This document will serve as a working document for the proposed project plan/syllabus for ME 391: Independent Study. This document serves to document the proposed goals for Matt Post (ME’22) for this course. Matt and Professor Brown have identified the need of a high level lap time simulator for Lafayette Motorsports Endeavor, which will be the focus of Matt’s independent study.
-
-## Project Description:
+# Project Description 
 
 This project is to develop a lap time simulation tool to be used for the Lafayette Motorsports project. The lap time simulation will allow for Lafayette Motorsports to input GPS data for a given track and relevant car parameters and have returned their projected lap time around the track for varying driver styles. The project is split into three tentative phases (w/an additional phase 0 for initial administrative work):
 
