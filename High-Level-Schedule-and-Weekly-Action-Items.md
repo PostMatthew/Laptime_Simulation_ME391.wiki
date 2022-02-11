@@ -41,8 +41,11 @@ Action Items:
 Action Items:
 
 * Functionalize SS Cornering for PM
-* Similar concept to what was done w/Harry’s code
-* Begin Construction of Relevant Additional Models
+* Functionalize GPS --> Station calculations
+* Repackage Car struct to include sub structs for suspension & engine parameters
+* Update Documentation
+* Write in derivations of GPS --> Station functions
+* Repackage Driver decisions into one function
 
 ***
 
