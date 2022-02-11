@@ -2,7 +2,13 @@
 
 This section will give a week by week break down of what work has been accomplished. This section will work in descending order (Week 1 being last and Week 15 being first at conclusion of semester). This section will also house any potential issues or questions that should/need to be addressed for the following week.
 
-
+## Week #3:
+* Implemented SS cornering notebook & documentation
+* Functionalized GPS --> Station calculations
+* Repackaged Car struct to include sub structs for suspension & engine parameters
+* Wrote in derivations of GPS --> Station functions
+* Repackage Driver decisions into one function
+* Created Test tracks using "MyTracks" iphone application
 ## Week #2:
 - Found GPS app to create test track
 Construct test track
